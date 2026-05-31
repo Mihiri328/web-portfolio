@@ -382,3 +382,36 @@ footer{
     font-size:35px;
     cursor:pointer;
 }
+
+/* SOCIAL ICONS UNDER BUTTONS */
+.social-icons{
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+}
+
+.icon{
+    width:45px;
+    height:45px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    background:#1e293b;
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.icon:hover{
+    transform:translateY(-5px);
+    background:#38bdf8;
+}
+
+/* brand colors on hover */
+.fb:hover{background:#1877f2;}
+.ig:hover{background:#e1306c;}
+.wa:hover{background:#25d366;}
+.gh:hover{background:#333;}
+.ln:hover{background:#0077b5;}
